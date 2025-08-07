@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppIMC.MainPage"
+             BackgroundColor="{StaticResource Gray100}"
+             Padding="20">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="24">
+
+
+
+            <Label Text="Calculadora de IMC"
+                   FontSize="36"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource PrimaryDarkText}"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Informe seu peso (kg)"
+                   FontSize="16"
+                   TextColor="{StaticResource Gray600}" />
+
+            <Entry x:Name="txt_peso"
+                   Placeholder="Ex: 70"
+                   Keyboard="Numeric"
+                   BackgroundColor="{StaticResource White}"
+                   TextColor="{StaticResource Black}"
+                   HeightRequest="50"
+                   Margin="0,0,0,10"
+                   HorizontalOptions="Fill" />
+
+            <Label Text="Informe sua altura (m)"
+                   FontSize="16"
+                   TextColor="{StaticResource Gray600}" />
+
+            <Entry x:Name="txt_altura"
+                   Placeholder="Ex: 1.75"
+                   Keyboard="Numeric"
+                   BackgroundColor="{StaticResource White}"
+                   TextColor="{StaticResource Black}"
+                   HeightRequest="50"
+                   Margin="0,0,0,10"
+                   HorizontalOptions="Fill" />
+
+            <Button Text="Calcular"
+                    Clicked="Button_Clicked"
+                    BackgroundColor="{StaticResource Primary}"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    HeightRequest="50"
+                    HorizontalOptions="Fill" />
+
+            <Image Source="imc.jpg"
+Aspect="AspectFit"
+HorizontalOptions="Fill"
+MaximumWidthRequest="800"/>
+
+            <Label Text="Resultado:"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource PrimaryDarkText}"
+                   Margin="0,24,0,6" />
+
+            <Label x:Name="lbl_resultado"
+                   Text="Índice de Massa Corporal"
+                   FontSize="16"
+                   TextColor="{StaticResource Gray900}"
+                   HorizontalOptions="Center" />
+
+            <VerticalStackLayout Padding="16"
+                                 BackgroundColor="{StaticResource White}"
+                                 Margin="0,24,0,0"
+                                 Spacing="8">
+
+                <Label Text="Classificações do IMC"
+                       FontAttributes="Bold"
+                       FontSize="16"
+                       TextColor="{StaticResource Primary}" 
+                       HorizontalOptions="Center" />
+
+                <Label Text="Abaixo de 18,50 = Abaixo do Peso"
+                       TextColor="{StaticResource Gray600}" />
+                <Label Text="Entre 18,60 e 24,99 = Peso ideal (parabéns)"
+                       TextColor="{StaticResource Gray600}" />
+                <Label Text="Entre 25 e 29,99 = Levemente acima do peso"
+                       TextColor="{StaticResource Gray600}" />
+                <Label Text="Entre 30 e 34,99 = Obesidade Grau I"
+                       TextColor="{StaticResource Gray600}" />
+                <Label Text="Entre 35 e 39,99 = Obesidade Grau II"
+                       TextColor="{StaticResource Gray600}" />
+                <Label Text="Acima de 40 = Obesidade Grau III"
+                       TextColor="{StaticResource Gray600}" />
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
